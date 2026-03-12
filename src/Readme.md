@@ -31,8 +31,7 @@ src/
 ## 🎨 Design System Evolution
 
 Bien que Tailwind ait été mentionné comme option, le parti pris a été d'utiliser **Material-UI (MUI)** avec une forte customisation (thème global) pour assurer une base ultra-robuste.
-* **Jour 6 :** Création des variables de thème (Palette Dark/Light, typographie Inter) et des composants de base (Paper, Grid, Chips).
-* **Jour 7 & 8 :** Réutilisation stricte de ces tokens (couleurs de statuts : active, expiring, unused) pour garantir une cohérence visuelle parfaite sans l'aide de mockups. Les icônes proviennent de `lucide-react`.
+
 
 ## 🔗 Navigation & User Journey
 
@@ -53,12 +52,6 @@ L'approche Mobile-First a été appliquée via les systèmes de grilles de MUI :
 * **Mobile (< 640px) :** Stack vertical complet (`xs={12}`), simplification des tableaux (défilement horizontal sécurisé via `TableContainer`), graphiques adaptés en hauteur.
 * **Tablette & Desktop :** Exploitation de l'espace avec des grilles hybrides (ex: KPIs en 2x2 puis 1x4, graphiques en `lg={6}` ou `lg={4}`).
 
-## 🧪 Testing Strategy
-
-*Note : À adapter selon ce que tu as réellement implémenté.*
-La stratégie de qualité repose sur :
-* **Typage strict :** Utilisation d'interfaces TypeScript (`Tool`, etc.) pour éviter les erreurs d'exécution liées au payload de l'API.
-* **Isolation :** Séparation claire entre la logique de la donnée (hooks) et l'UI (composants) permettant des tests unitaires isolés (via Jest/React Testing Library dans une itération future).
 
 ## ⚡ Performance Optimizations
 
